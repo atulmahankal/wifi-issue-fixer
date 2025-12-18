@@ -1,0 +1,16 @@
+[Unit]
+Description=WiFi Connectivity Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/atul/Downloads/wifi error/wifi monitor
+Restart=always
+RestartSec=10
+User=atul
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

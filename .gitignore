@@ -1,0 +1,8 @@
+# WiFi Tool - Git Ignore File
+
+# Ignore all log files
+wifi_logs/
+*.log
+
+# Ignore diagnostic reports
+*_diagnostic_report_*.txt
